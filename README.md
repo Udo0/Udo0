@@ -13,6 +13,7 @@ My portfolio combines hands-on IT operations experience with database design, fu
 | **[Carrr — Fleet Management System](https://github.com/Udo0/CARRRR/tree/development)** | Personal project for rental collections, driver assignments, maintenance, financial reconciliation and reporting. Designing the data model, API and mobile-friendly web application with a structured development and testing workflow. **In development.** | C#, .NET 10, SQL Server, React, TypeScript, GitHub Actions |
 | **[AdventureWorks — Sales & Profitability Analytics](https://github.com/Udo0/Adventure-Works)** | End-to-end BI analysis using the AdventureWorks sample dataset: SQL queries, DAX measures, an interactive Power BI report, product profitability and customer purchasing analysis. | SQL Server, T-SQL, Power BI, DAX |
 | **[Instant — Local Service Reservation System](https://github.com/Udo0/Instant)** | Collaborative graduation project. My role: Team Manager & Database Contributor, coordinating responsibilities and consolidating the team's code. The academic prototype supports customer reservations, venue management and Firebase authentication/profile storage. | Flutter, Dart, Firebase, Firestore |
+| **[Education Data Warehouse](https://github.com/Udo0/Education-Data-Warehouse)** | Collaborative academic data engineering project: CSV/JSON ingestion, ETL, SQLite star schema, SQL OLAP and visual reporting. Reproducible pipeline processes 2,400 valid synthetic assessments; three automated tests validate data quality and integrity. | Python, pandas, SQLite, SQL, Matplotlib |
 
 ### AdventureWorks dashboard
 
@@ -33,11 +34,10 @@ The sample-data report displays **$109.85M product revenue**, **$9.37M gross pro
 
 ## Additional academic work
 
-- **Education Data Warehouse:** CSV/JSON ingestion, Python data cleaning, dimensional modeling in SQLite, OLAP operations and visualizations.
 - **CyberGuard-AI:** backend integration work for a university cybersecurity application connecting a frontend, network-traffic classification model and database.
 - **[BoTIoT Project](https://github.com/Udo0/BoTIoT_Project):** IoT network-traffic analysis project outline; implementation files are not yet published in that repository.
 
-The education warehouse and CyberGuard-AI source repositories are not yet published here.
+The CyberGuard-AI source repository is not yet published here.
 
 ## Education & professional learning
 
